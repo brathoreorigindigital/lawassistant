@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env.local
+.env
+.env.*
+!.env.example
+.pytest_cache/
+tests/
+Knowledge Documents/

@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "databricks-ai-dev-kit": {
+      "type": "stdio",
+      "command": "C:/Projetcs/LawAssistant/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Projetcs/LawAssistant/tools/databricks_mcp_bridge.py"
+      ],
+      "env": {
+        "DATABRICKS_HOST": "https://dbc-ef074e0d-339d.cloud.databricks.com",
+        "DATABRICKS_CONFIG_PROFILE": "DEFAULT",
+        "DATABRICKS_MCP_SERVER_URL": "https://dbc-ef074e0d-339d.cloud.databricks.com/api/2.0/mcp/vector-search/legal_assistant/ipc_data"
+      }
+    }
+  }
+}

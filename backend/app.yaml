@@ -1,0 +1,25 @@
+command:
+  - python
+  - main.py
+
+# Config for the deployed app. Secrets are NOT stored here: the app authenticates
+# with its own service principal (DATABRICKS_HOST / DATABRICKS_CLIENT_ID /
+# DATABRICKS_CLIENT_SECRET are injected by Databricks Apps), and .env is excluded
+# from the upload by .databricksignore.
+env:
+  - name: LLM_PROVIDER
+    value: "databricks"
+  - name: DATABRICKS_LLM_ENDPOINT
+    valueFrom: "llm-endpoint"
+  - name: VECTOR_ENDPOINT_NAME
+    value: "law_search_endpoint"
+  - name: VECTOR_INDEX_LEGAL
+    value: "law.kb.doc_chunks_index"
+  - name: VECTOR_INDEX_TAXATION
+    value: "law.kb.doc_chunks_index"
+  - name: VECTOR_INDEX_BANKING
+    value: "law.kb.doc_chunks_index"
+  - name: VECTOR_INDEX_EDUCATION
+    value: "law.kb.doc_chunks_index"
+  - name: VECTOR_SEARCH_SCORE_THRESHOLD
+    value: "0.45"

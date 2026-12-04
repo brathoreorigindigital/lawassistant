@@ -1,0 +1,16 @@
+:root {
+  --font-display: "Sora", "Segoe UI", sans-serif;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+  --color-bg-1: #fbf6ef;
+  --color-bg-2: #e8f0e7;
+  --color-card: #ffffffd9;
+  --color-border: #d4ddce;
+  --color-text: #213229;
+  --color-muted: #536355;
+  --color-accent: #1f6f4f;
+  --color-accent-strong: #125238;
+  --color-error: #a12828;
+  --shadow-lg: 0 20px 45px rgba(16, 33, 25, 0.14);
+  --radius-xl: 24px;
+  --radius-lg: 14px;
+}
